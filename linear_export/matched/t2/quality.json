@@ -1,0 +1,182 @@
+{
+  "source": "t2",
+  "units": "level-zero voxels",
+  "spacing_voxels": 6.0,
+  "source_samples_uv": [
+    [
+      0.5,
+      0.3333333333333333
+    ],
+    [
+      0.25,
+      0.6666666666666666
+    ],
+    [
+      0.75,
+      0.1111111111111111
+    ],
+    [
+      0.125,
+      0.4444444444444444
+    ],
+    [
+      0.625,
+      0.7777777777777778
+    ],
+    [
+      0.375,
+      0.2222222222222222
+    ],
+    [
+      0.875,
+      0.5555555555555556
+    ],
+    [
+      0.0625,
+      0.8888888888888888
+    ],
+    [
+      0.5625,
+      0.037037037037037035
+    ],
+    [
+      0.3125,
+      0.37037037037037035
+    ],
+    [
+      0.8125,
+      0.7037037037037037
+    ],
+    [
+      0.1875,
+      0.14814814814814814
+    ],
+    [
+      0.6875,
+      0.48148148148148145
+    ],
+    [
+      0.4375,
+      0.8148148148148148
+    ],
+    [
+      0.9375,
+      0.25925925925925924
+    ],
+    [
+      0.03125,
+      0.5925925925925926
+    ]
+  ],
+  "accepted_source_cells": 54828,
+  "source_uv": {
+    "min_jacobian": 0.6335642226040363,
+    "nonpositive_cells": 0
+  },
+  "output_vertices": {
+    "base": 242649,
+    "candidate": 242649,
+    "common": 242649,
+    "lost": 0,
+    "added": 0
+  },
+  "output_cells": {
+    "base": 236923,
+    "candidate": 236923,
+    "common": 236923,
+    "lost": 0,
+    "added": 0
+  },
+  "orientation": {
+    "double_area_tolerance": 3.6e-07,
+    "main_ad": {
+      "base": {
+        "degenerate_triangles": 0,
+        "min_double_area": 15.350687131697478,
+        "fold_flags": 0
+      },
+      "candidate": {
+        "degenerate_triangles": 0,
+        "min_double_area": 14.828957355098062,
+        "fold_flags": 0
+      },
+      "fold_flags_on_common": {
+        "base": 0,
+        "candidate": 0,
+        "common": 0,
+        "lost": 0,
+        "added": 0
+      },
+      "fold_flags_across_common_cells": {
+        "base": 0,
+        "candidate": 0,
+        "common": 0,
+        "lost": 0,
+        "added": 0
+      },
+      "reversed_or_perpendicular_vs_base": 0
+    },
+    "cross_bc": {
+      "base": {
+        "degenerate_triangles": 0,
+        "min_double_area": 15.616497841529942,
+        "fold_flags": 0
+      },
+      "candidate": {
+        "degenerate_triangles": 0,
+        "min_double_area": 14.411163271999605,
+        "fold_flags": 0
+      },
+      "fold_flags_on_common": {
+        "base": 0,
+        "candidate": 0,
+        "common": 0,
+        "lost": 0,
+        "added": 0
+      },
+      "fold_flags_across_common_cells": {
+        "base": 2,
+        "candidate": 0,
+        "common": 0,
+        "lost": 2,
+        "added": 0
+      },
+      "reversed_or_perpendicular_vs_base": 0
+    }
+  },
+  "interior_probes": {
+    "total": 877248,
+    "base": 837115,
+    "candidate": 837115,
+    "common": 837115,
+    "lost": 0,
+    "added": 0
+  },
+  "fully_supported_source_cells": {
+    "base": 49390,
+    "candidate": 49390,
+    "common": 49390,
+    "lost": 0,
+    "added": 0
+  },
+  "error_voxels": {
+    "n": 837115,
+    "base": {
+      "mean": 0.05671065295169415,
+      "median": 0.037979424403124615,
+      "p90": 0.12735487187452904,
+      "p99": 0.2897754470477133,
+      "max": 2.274779961916816
+    },
+    "candidate": {
+      "mean": 0.024587155400474504,
+      "median": 0.01524224594429666,
+      "p90": 0.05716886205214201,
+      "p99": 0.13733812445450302,
+      "max": 2.0234397757392775
+    },
+    "improved": 657253,
+    "worse": 179862,
+    "unchanged": 0
+  }
+}

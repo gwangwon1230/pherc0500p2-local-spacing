@@ -1,0 +1,16 @@
+{
+  "samples": 1499590,
+  "subdivisions": 10,
+  "output_interpolation": "bilinear",
+  "input_interpolation": "bilinear",
+  "edge_weight": 0.08,
+  "regularization": 0.04,
+  "move_cap_voxels": 0.63,
+  "cap_reference": "bilinear node grid before final guard",
+  "max_from_nodes": 3.015231736882906,
+  "method": "matched",
+  "vertices": 231045,
+  "changed": 230626,
+  "shift_mean": 0.1640562865675979,
+  "shift_max": 2.8914945609029847
+}

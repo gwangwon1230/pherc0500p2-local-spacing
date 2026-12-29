@@ -6,6 +6,8 @@ The two inputs describe one segment, `20250611171318-z_dbg_gen_00440_inp_hr`, on
 
 **Additional check on 45 other segments.** Using the same solver and a new interior test, local spacing reduced diagonal error P90 on 45/45 segments and mean CT sampling error on 44/45. The median segment-level CT error fell from 0.6402 to 0.2733 gray levels. [See every result, the exception and the reproduction steps](validation45/README.md). These measurements cover one scan and do not establish reading accuracy.
 
+**Alternative export for bilinear interpolation.** The [two fitted TIFXYZ grids, block table and replay](linear_export/README.md) use the original map of this one segment. Across a third set of CT blocks, fitted grids reduced mean pixel-center intensity error relative to the earlier files by 83.6% on native and 56.2% on T2. A simpler bilinear node export had a slightly lower native mean error. This is a separate Python test of linear sampling. The measurements below still describe the original exports.
+
 ## Why this patch
 
 [Villa issue 3153](https://github.com/ScrollPrize/villa/issues/3153) and its [follow-up on residual pitch error](https://github.com/ScrollPrize/villa/issues/3153#issuecomment-8119542243) identified a case in which changing one scale leaves a large spread in local spacing. The original post body was removed before this experiment. The follow-up and the public XYZ data motivated an independent implementation. A [separate release](https://github.com/ScrollPrize/villa/issues/3153#issuecomment-8158127222) addresses PHerc0814. This package addresses PHerc0500P2 only.

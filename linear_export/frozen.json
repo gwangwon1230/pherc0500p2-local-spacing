@@ -1,0 +1,40 @@
+{
+  "selection": "matched",
+  "settings": {
+    "edge": 0.08,
+    "reg": 0.04,
+    "source": "bilinear",
+    "output": "bilinear"
+  },
+  "test": "third",
+  "primary": "center-layer pixel-center gray MAE on common samples",
+  "secondary": [
+    "four-voxel edge step",
+    "source-cell interior probes"
+  ],
+  "sha256": {
+    "compare_ct.py": "d358e98d8b0a0819092f3006fd79dbcfaac0eb2bc5847029562be36131f1be7b",
+    "fit_grid.py": "7d010a6e288e2f9507365b5d9625e8cf96241648950f000c934ac620137c9945",
+    "pixel_centres.py": "f48977bcc3e0852975db42ec659db73099af5091edcc923c4fdf4c0660e57740",
+    "validation/linear_check.py": "d88c33afc5ada0c4bb43e3728ab327bb918fe99b974cb390a6e869596d60e7da",
+    "validation/interior.py": "9b932c747871f5734f5fd3a9859beebb4c9c95c684d384def85ecae6e5a34131",
+    "eval/inputs.json": "f41fd8416532755bf7fb1526813577c122e5454b4e371ce68879dfc71211e294",
+    "eval/selection.json": "948290fb09ed6164cb6a115c20553b0b161ecbadb5b7472ccad5ed4b44c05a90",
+    "matched/native/surface.tifxyz/meta.json": "fa46d6ac96dc188d450d25bb4767d90e4d08e82bc314ca8d6c2d3f75bdf90bc8",
+    "matched/native/surface.tifxyz/x.tif": "8d2ac15df1723f3478b43056891cccdf9de0056c9b45b1333e6e5a94f4de5031",
+    "matched/native/surface.tifxyz/y.tif": "88307f30d8dcb9f1b07e6297beace754dea2aeaa284721e7e576cb50e1a2ce4e",
+    "matched/native/surface.tifxyz/z.tif": "be8f25b7d617b4cacb33dce9ca66f80c64686cba74a24f1551db720dcaa260c0",
+    "matched/t2/surface.tifxyz/meta.json": "531588d4f0d2a9607f05088e0a7d23a2a593773bbcf9e37e6978e50f651a0c6c",
+    "matched/t2/surface.tifxyz/x.tif": "c823acd2f1b2adc8762721f9a5ffb002ec7ec2eab329d58ea9f014bcd1728804",
+    "matched/t2/surface.tifxyz/y.tif": "1fa99203c2e980040afea99002a914f7a2ca460d0f99ddef415950a3427f9cff",
+    "matched/t2/surface.tifxyz/z.tif": "e11881ad4e5887eb4a42d91f05f07542c5eccdae5dd6a570501f03457d6de545",
+    "nodes/native/surface.tifxyz/meta.json": "1e20c07926ef575ee43575931d9d3b233a49c794e6c6250f60bddb8c0467fa48",
+    "nodes/native/surface.tifxyz/x.tif": "a60bd873604e89d9171ae9245684f9c905f98e7356c486d7446f99931241ee5c",
+    "nodes/native/surface.tifxyz/y.tif": "90b128f68d0a89d6c4e8c1962ed39a3e77a03fdf1e36782bf7dc44588ebffc16",
+    "nodes/native/surface.tifxyz/z.tif": "2e795406d3900be11fe6c736f57ca004cd131f37cb56ed95c5c52c398d1b001b",
+    "nodes/t2/surface.tifxyz/meta.json": "1d82603984fddc67d63273e7ddf18177809298d96218791741f8685171df7cb4",
+    "nodes/t2/surface.tifxyz/x.tif": "f73d7fbc48354756154ac3b3a510a7a261f0e44648a2cf44cf8ce5250460e53e",
+    "nodes/t2/surface.tifxyz/y.tif": "6b73547374878e32946f0a61e5440de92f87e72dd184505facd60509e5518404",
+    "nodes/t2/surface.tifxyz/z.tif": "606a6d53c8f2fb21792b025a34dd3313ef3419ced166b19cb642f4e23840974d"
+  }
+}

@@ -1,0 +1,379 @@
+{
+  "source_sha256": {
+    "inputs.json": "c3a9859d64d0083e893971ba2fac4d5781791e30a2dd057e262618d9d72f273a",
+    "check_ct.py": "1319fe2de7cf93648add50e52c1db8fd51f29786465b8c55e5adb370579975f2",
+    "regrid.py": "b623e7b4b39f1c4c226aa8794019d88e53d7b84c8063f2e320383e6de01bcc85",
+    "lock_third.py": "1cce844a8dd71342be73e72288393360da30d6331bf50cd431b2f6f8d8528a47"
+  },
+  "geometry_inputs": {
+    "t2/meta.json": {
+      "size": 320,
+      "sha256": "16583d9bdb1ba4877e993605c62d1fba14a6bbd2cf80e54f4f1b23f42bf7fc77",
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0500P2/segments/20250611171318-z_dbg_gen_00440_inp_hr/mesh/20250611171318-on-20250820143440-9.362um-t2.tifxyz/meta.json"
+    },
+    "t2/x.tif": {
+      "size": 421640,
+      "sha256": "8e42020e73b5bbeb229ac47c4d538a2aca302359e54d0571256c0e8806af32e2",
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0500P2/segments/20250611171318-z_dbg_gen_00440_inp_hr/mesh/20250611171318-on-20250820143440-9.362um-t2.tifxyz/x.tif"
+    },
+    "t2/y.tif": {
+      "size": 421640,
+      "sha256": "e314c59c85474952aff11e2984470402ac2f3a47138f123fa14bcd297fc3aa23",
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0500P2/segments/20250611171318-z_dbg_gen_00440_inp_hr/mesh/20250611171318-on-20250820143440-9.362um-t2.tifxyz/y.tif"
+    },
+    "t2/z.tif": {
+      "size": 421640,
+      "sha256": "a93335f56a14e7b859ff6e7ba151ccbacb73f1a83cc9bbb3724b846069bd8331",
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0500P2/segments/20250611171318-z_dbg_gen_00440_inp_hr/mesh/20250611171318-on-20250820143440-9.362um-t2.tifxyz/z.tif"
+    }
+  },
+  "rule": [
+    "Source geometry only. A complete T2 cell has four present corners in one 128^3 block, all local coordinates strictly between 1 and 126.",
+    "Each three-block Z band excludes the two original choices from check_ct.pick_chunks. Coordinates are Z,Y,X in level-0 block units.",
+    "Use only blocks with XY Chebyshev distance at least 3 from both prior choices. If none, maximize the lesser of the two distances.",
+    "Within the eligible set maximize the number of interior T2 cells, then choose the lexicographically smallest Z,Y,X."
+  ],
+  "blocks": [
+    {
+      "band_zyx_z_inclusive": [
+        17,
+        19
+      ],
+      "first_zyx": [
+        19,
+        11,
+        14
+      ],
+      "second_zyx": [
+        19,
+        12,
+        19
+      ],
+      "remaining_count": 24,
+      "selection_radius": 3,
+      "eligible_count": 1,
+      "fallback": false,
+      "zyx": [
+        19,
+        13,
+        22
+      ],
+      "interior_t2_cells": 3,
+      "xy_chebyshev_from_first": 8,
+      "xy_chebyshev_from_second": 3,
+      "key": "ct/19_13_22.bin",
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0500P2/volumes/20250820143440-9.362um-1.2m-113keV-masked.zarr/0/19/13/22",
+      "size": 2097152
+    },
+    {
+      "band_zyx_z_inclusive": [
+        20,
+        22
+      ],
+      "first_zyx": [
+        22,
+        13,
+        19
+      ],
+      "second_zyx": [
+        21,
+        10,
+        12
+      ],
+      "remaining_count": 50,
+      "selection_radius": 3,
+      "eligible_count": 11,
+      "fallback": false,
+      "zyx": [
+        22,
+        12,
+        15
+      ],
+      "interior_t2_cells": 75,
+      "xy_chebyshev_from_first": 4,
+      "xy_chebyshev_from_second": 3,
+      "key": "ct/22_12_15.bin",
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0500P2/volumes/20250820143440-9.362um-1.2m-113keV-masked.zarr/0/22/12/15",
+      "size": 2097152
+    },
+    {
+      "band_zyx_z_inclusive": [
+        23,
+        25
+      ],
+      "first_zyx": [
+        25,
+        12,
+        13
+      ],
+      "second_zyx": [
+        24,
+        13,
+        18
+      ],
+      "remaining_count": 56,
+      "selection_radius": 3,
+      "eligible_count": 20,
+      "fallback": false,
+      "zyx": [
+        25,
+        10,
+        10
+      ],
+      "interior_t2_cells": 84,
+      "xy_chebyshev_from_first": 3,
+      "xy_chebyshev_from_second": 8,
+      "key": "ct/25_10_10.bin",
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0500P2/volumes/20250820143440-9.362um-1.2m-113keV-masked.zarr/0/25/10/10",
+      "size": 2097152
+    },
+    {
+      "band_zyx_z_inclusive": [
+        26,
+        28
+      ],
+      "first_zyx": [
+        26,
+        13,
+        16
+      ],
+      "second_zyx": [
+        28,
+        11,
+        10
+      ],
+      "remaining_count": 64,
+      "selection_radius": 3,
+      "eligible_count": 25,
+      "fallback": false,
+      "zyx": [
+        26,
+        12,
+        13
+      ],
+      "interior_t2_cells": 83,
+      "xy_chebyshev_from_first": 3,
+      "xy_chebyshev_from_second": 3,
+      "key": "ct/26_12_13.bin",
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0500P2/volumes/20250820143440-9.362um-1.2m-113keV-masked.zarr/0/26/12/13",
+      "size": 2097152
+    },
+    {
+      "band_zyx_z_inclusive": [
+        29,
+        31
+      ],
+      "first_zyx": [
+        31,
+        11,
+        9
+      ],
+      "second_zyx": [
+        30,
+        13,
+        16
+      ],
+      "remaining_count": 71,
+      "selection_radius": 3,
+      "eligible_count": 33,
+      "fallback": false,
+      "zyx": [
+        31,
+        12,
+        12
+      ],
+      "interior_t2_cells": 90,
+      "xy_chebyshev_from_first": 3,
+      "xy_chebyshev_from_second": 4,
+      "key": "ct/31_12_12.bin",
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0500P2/volumes/20250820143440-9.362um-1.2m-113keV-masked.zarr/0/31/12/12",
+      "size": 2097152
+    },
+    {
+      "band_zyx_z_inclusive": [
+        32,
+        34
+      ],
+      "first_zyx": [
+        32,
+        11,
+        9
+      ],
+      "second_zyx": [
+        33,
+        13,
+        18
+      ],
+      "remaining_count": 78,
+      "selection_radius": 3,
+      "eligible_count": 36,
+      "fallback": false,
+      "zyx": [
+        34,
+        15,
+        25
+      ],
+      "interior_t2_cells": 101,
+      "xy_chebyshev_from_first": 16,
+      "xy_chebyshev_from_second": 7,
+      "key": "ct/34_15_25.bin",
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0500P2/volumes/20250820143440-9.362um-1.2m-113keV-masked.zarr/0/34/15/25",
+      "size": 2097152
+    },
+    {
+      "band_zyx_z_inclusive": [
+        35,
+        37
+      ],
+      "first_zyx": [
+        35,
+        15,
+        24
+      ],
+      "second_zyx": [
+        36,
+        12,
+        11
+      ],
+      "remaining_count": 77,
+      "selection_radius": 3,
+      "eligible_count": 44,
+      "fallback": false,
+      "zyx": [
+        35,
+        11,
+        8
+      ],
+      "interior_t2_cells": 89,
+      "xy_chebyshev_from_first": 16,
+      "xy_chebyshev_from_second": 3,
+      "key": "ct/35_11_8.bin",
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0500P2/volumes/20250820143440-9.362um-1.2m-113keV-masked.zarr/0/35/11/8",
+      "size": 2097152
+    },
+    {
+      "band_zyx_z_inclusive": [
+        38,
+        40
+      ],
+      "first_zyx": [
+        39,
+        11,
+        7
+      ],
+      "second_zyx": [
+        40,
+        12,
+        15
+      ],
+      "remaining_count": 91,
+      "selection_radius": 3,
+      "eligible_count": 63,
+      "fallback": false,
+      "zyx": [
+        39,
+        15,
+        25
+      ],
+      "interior_t2_cells": 172,
+      "xy_chebyshev_from_first": 18,
+      "xy_chebyshev_from_second": 10,
+      "key": "ct/39_15_25.bin",
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0500P2/volumes/20250820143440-9.362um-1.2m-113keV-masked.zarr/0/39/15/25",
+      "size": 2097152
+    },
+    {
+      "band_zyx_z_inclusive": [
+        41,
+        43
+      ],
+      "first_zyx": [
+        42,
+        14,
+        20
+      ],
+      "second_zyx": [
+        42,
+        12,
+        16
+      ],
+      "remaining_count": 93,
+      "selection_radius": 3,
+      "eligible_count": 49,
+      "fallback": false,
+      "zyx": [
+        41,
+        15,
+        23
+      ],
+      "interior_t2_cells": 118,
+      "xy_chebyshev_from_first": 3,
+      "xy_chebyshev_from_second": 7,
+      "key": "ct/41_15_23.bin",
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0500P2/volumes/20250820143440-9.362um-1.2m-113keV-masked.zarr/0/41/15/23",
+      "size": 2097152
+    },
+    {
+      "band_zyx_z_inclusive": [
+        44,
+        46
+      ],
+      "first_zyx": [
+        45,
+        13,
+        17
+      ],
+      "second_zyx": [
+        45,
+        16,
+        26
+      ],
+      "remaining_count": 68,
+      "selection_radius": 3,
+      "eligible_count": 33,
+      "fallback": false,
+      "zyx": [
+        46,
+        14,
+        20
+      ],
+      "interior_t2_cells": 102,
+      "xy_chebyshev_from_first": 3,
+      "xy_chebyshev_from_second": 6,
+      "key": "ct/46_14_20.bin",
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0500P2/volumes/20250820143440-9.362um-1.2m-113keV-masked.zarr/0/46/14/20",
+      "size": 2097152
+    },
+    {
+      "band_zyx_z_inclusive": [
+        47,
+        49
+      ],
+      "first_zyx": [
+        48,
+        14,
+        21
+      ],
+      "second_zyx": [
+        47,
+        15,
+        26
+      ],
+      "remaining_count": 37,
+      "selection_radius": 3,
+      "eligible_count": 4,
+      "fallback": false,
+      "zyx": [
+        47,
+        14,
+        18
+      ],
+      "interior_t2_cells": 82,
+      "xy_chebyshev_from_first": 3,
+      "xy_chebyshev_from_second": 8,
+      "key": "ct/47_14_18.bin",
+      "url": "https://vesuvius-challenge-open-data.s3.us-east-1.amazonaws.com/PHerc0500P2/volumes/20250820143440-9.362um-1.2m-113keV-masked.zarr/0/47/14/18",
+      "size": 2097152
+    }
+  ]
+}
