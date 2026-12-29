@@ -4,6 +4,8 @@ This tool fits a two-dimensional map to the measured distances on a papyrus surf
 
 The two inputs describe one segment, `20250611171318-z_dbg_gen_00440_inp_hr`, on volume `20250820143440` at 9.362 µm per voxel. The inputs have different sampling densities. The independent unit is a single segment. These results measure geometric fidelity and CT sampling consistency. No model was trained and no text or ink recovery is claimed.
 
+**Additional check on 45 other segments.** Using the same solver and a new interior test, local spacing reduced diagonal error P90 on 45/45 segments and mean CT sampling error on 44/45. The median segment-level CT error fell from 0.6402 to 0.2733 gray levels. [See every result, the exception and the reproduction steps](validation45/README.md). These measurements cover one scan and do not establish reading accuracy.
+
 ## Why this patch
 
 [Villa issue 3153](https://github.com/ScrollPrize/villa/issues/3153) and its [follow-up on residual pitch error](https://github.com/ScrollPrize/villa/issues/3153#issuecomment-8119542243) identified a case in which changing one scale leaves a large spread in local spacing. The original post body was removed before this experiment. The follow-up and the public XYZ data motivated an independent implementation. A [separate release](https://github.com/ScrollPrize/villa/issues/3153#issuecomment-8158127222) addresses PHerc0814. This package addresses PHerc0500P2 only.
