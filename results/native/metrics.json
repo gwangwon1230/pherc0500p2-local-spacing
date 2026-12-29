@@ -1,0 +1,89 @@
+{
+  "source_shape_yx": [
+    167,
+    135
+  ],
+  "output_shape_yx": [
+    770,
+    630
+  ],
+  "published_step": 19.99999970197678,
+  "median_step": 28.0496808396527,
+  "output_step": 6.0,
+  "source_cells": 13053,
+  "fitted_cells": 11250,
+  "output_cells": 225470,
+  "output_vertices": 231045,
+  "fitted_pct": 86.187,
+  "area_voxels_squared": {
+    "all": 8997984.835961752,
+    "accepted": 8351456.216130001,
+    "exported": 8109665.561663596
+  },
+  "area_pct_of_accepted": 97.105,
+  "area_pct_of_all": 90.128,
+  "absolute_diagonal_pitch_error_pct": {
+    "published_all": {
+      "p50": 40.4287,
+      "p90": 56.1477,
+      "p95": 105.7484,
+      "p99": 808.3632
+    },
+    "global_median_all": {
+      "p50": 4.206,
+      "p90": 37.6533,
+      "p95": 78.0937,
+      "p99": 547.6816
+    },
+    "global_median_same_cells": {
+      "p50": 3.5729,
+      "p90": 13.9022,
+      "p95": 23.499,
+      "p99": 49.2103
+    },
+    "local_uv_same_cells": {
+      "p50": 0.8848,
+      "p90": 3.3191,
+      "p95": 4.8089,
+      "p99": 9.9114
+    },
+    "resampled_complete_output": {
+      "p50": 0.8698,
+      "p90": 3.1713,
+      "p95": 4.7091,
+      "p99": 10.4239
+    }
+  },
+  "absolute_axis_pitch_error_pct": {
+    "published_all": {
+      "p50": 40.9182,
+      "p90": 58.7894,
+      "p95": 88.2973,
+      "p99": 913.14
+    },
+    "global_median_all": {
+      "p50": 4.4307,
+      "p90": 40.3475,
+      "p95": 76.8833,
+      "p99": 622.3896
+    },
+    "global_median_same_cells": {
+      "p50": 3.6742,
+      "p90": 15.5433,
+      "p95": 25.7188,
+      "p99": 48.4067
+    },
+    "local_uv_same_cells": {
+      "p50": 0.9452,
+      "p90": 3.7099,
+      "p95": 5.5658,
+      "p99": 13.1712
+    },
+    "resampled_complete_output": {
+      "p50": 0.8738,
+      "p90": 3.2673,
+      "p95": 4.7375,
+      "p99": 10.408
+    }
+  }
+}
